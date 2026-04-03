@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ali | Software Engineer & Educator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ALI<span>_</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Profile</a>
+            <a href="#skills">Expertise</a>
+            <a href="#projects">Portfolio</a>
+            <a href="#contact" class="nav-btn">Get Started</a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text" data-aos="fade-up">
+            <span class="badge">Available for Projects 2026</span>
+            <h1>Architecting Digital <span class="accent">Experiences.</span></h1>
+            <p>Software Engineering student at the intersection of technical science and web development. Specializing in educational tech and systems analysis.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left">
+            <div class="image-wrapper">
+                <img src="profile.png" alt="Muhammad Ali">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <small>01. Background</small>
+                <h2>A commitment to technical clarity.</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <p>I am a final-year Software Engineering student dedicated to the art of simplifying complexity. My background in technical sciences like Physics allows me to approach coding with mathematical precision and a systems-thinking mindset.</p>
+                </div>
+                <div class="about-stats" data-aos="fade-left">
+                    <div class="stat-item"><strong>4+</strong><span>Years Learning</span></div>
+                    <div class="stat-item"><strong>15+</strong><span>Project Builds</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section dark-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <small>02. Expertise</small>
+                <h2 class="light-text">Core Competencies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item" data-aos="zoom-in">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Engineering</h3>
+                    <p>Full-stack development focused on clean HTML, CSS, and modern frameworks.</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-gears"></i>
+                    <h3>Systems Analysis</h3>
+                    <p>Requirement Engineering and CPU Scheduling algorithm optimization.</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Educational Design</h3>
+                    <p>Curriculum development for FBISE students and technical writing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-box" data-aos="flip-up">
+                <div class="contact-header">
+                    <h2>Let's discuss your next project</h2>
+                    <p>Expect a response within 24 hours.</p>
+                </div>
+                <form class="pro-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <textarea placeholder="Tell me about your project needs..." rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Inquiry <i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Muhammad Ali. Built with precision.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 800, easing: 'ease-in-out', once: true });</script>
+</body>
+</html>
